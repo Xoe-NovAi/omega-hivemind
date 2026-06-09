@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+data/hall_of_records/
+data/handoffs/
+*.bak
+.DS_Store
